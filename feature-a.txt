@@ -1,2 +1,2 @@
 This is a feature A
-This is the FEATURE-A version
+This is the resolved version
